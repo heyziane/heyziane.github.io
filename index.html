@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziane — Photography, Video & Music</title>
+<meta name="description" content="Watch videos, listen to music and connect with Ziane on Instagram.">
+<link rel="icon" href="earth.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="links.js"></script>
+<style>header::before{filter:url(#blue-landscape)}</style></head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="blue-landscape" color-interpolation-filters="sRGB">
+    <feColorMatrix values="1.23 -.66 0 0 .01
+                           0 .83 0 0 .055
+                           -.65 .61 1.08 0 .14
+                           0 0 0 1 0"/>
+  </filter>
+</svg>
+<header id="top">
+<nav><img src="earth.png" width="40" height="40" alt="">
+<a href="#directory">Explore ↓</a>
+<button id="inquiries" aria-haspopup="dialog">Inquiries</button>
+<button id="share">Share <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 16V2m-6 6 6-6 6 6M3 13v9h18v-9"/></svg></button></nav>
+<div class="identity"><h1>Ziane<span>.</span></h1>
+<p>Photography &nbsp;/&nbsp; Video &nbsp;/&nbsp; Music</p></div>
+</header>
+<main id="directory">
+<h2>Directory</h2>
+<div id="links"></div>
+<noscript>Enable JavaScript to view the directory.</noscript>
+</main>
+<footer>© Ziane <a href="#top">Back to top ↑</a></footer>
+<dialog><form method="dialog"><button aria-label="Close">×</button></form>
+<label for="url">Share this page</label><input readonly id="url"><button id="copy">Copy link</button></dialog>
+<dialog id="contact" aria-labelledby="contact-title">
+  <form method="dialog"><button aria-label="Close">×</button></form>
+  <h2 id="contact-title">Inquiries</h2>
+  <form id="message" method="post">
+    <fieldset class="services">
+      <legend>What do you need?</legend>
+      <small>Select all that apply, or leave blank if you’re unsure.</small>
+      <label><input type="checkbox" name="services" value="DJ">DJ</label>
+      <label><input type="checkbox" name="services" value="Promotional video">Promotional video</label>
+      <label><input type="checkbox" name="services" value="Event photography">Event photography</label>
+      <label><input type="checkbox" name="services" value="Event videography">Event videography</label>
+      <label><input type="checkbox" name="services" value="Music production — custom instrumentals">Music production — custom instrumentals</label>
+    </fieldset>
+    <label>Name<input name="name" autocomplete="name" required maxlength="100"></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Subject (optional)<input name="subject" maxlength="150"></label>
+    <label>Details (optional)<textarea name="message" rows="3" placeholder="Date, location, or what you have in mind" maxlength="5000"></textarea></label>
+    <button id="send" disabled>Send inquiry</button>
+    <div role="status" id="feedback">Email is unavailable. You can reach me on <a href="https://www.instagram.com/hey_ziane/">Instagram</a>.</div>
+  </form>
+</dialog>
+</body></html>
+
+
+
+
